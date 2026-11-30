@@ -35,7 +35,6 @@ Olá! Sou o **Dean Lutumba**, estudante de **cibersegurança** e **desenvolvimen
 
 <!--
 ## 🚀 Projetos em destaque
-Remove estas marcas de comentário quando tiveres os links.
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
