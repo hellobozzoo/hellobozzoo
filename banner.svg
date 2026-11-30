@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="hellobozzoo - Cibersegurança e Software">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.l{opacity:0;animation:i .5s forwards}
+@keyframes i{to{opacity:1}}
+.c{animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#00ff9c"/><stop offset="1" stop-color="#00c2ff"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="378" rx="14" fill="#0d1117" stroke="url(#g)" stroke-width="2"/>
+<path d="M2 44H898" stroke="#30363d"/>
+<circle cx="26" cy="23" r="7" fill="#ff5f56"/><circle cx="50" cy="23" r="7" fill="#ffbd2e"/><circle cx="74" cy="23" r="7" fill="#27c93f"/>
+<text x="450" y="28" fill="#8b949e" font-size="14" text-anchor="middle">hellobozzoo@kali: ~</text>
+<text class="l" style="animation-delay:0.2s" x="36" y="82" font-size="18" fill="#c9d1d9" ><tspan fill="#00ff9c">hellobozzoo@kali</tspan>:<tspan fill="#00c2ff">~</tspan>$ whoami</text>
+<text class="l" style="animation-delay:0.8s" x="36" y="140" font-size="48" fill="url(#g)" font-weight="bold" letter-spacing="4">hellobozzoo</text>
+<text class="l" style="animation-delay:1.4s" x="36" y="182" font-size="18" fill="#c9d1d9" ><tspan fill="#00ff9c">hellobozzoo@kali</tspan>:<tspan fill="#00c2ff">~</tspan>$ cat perfil.txt</text>
+<text class="l" style="animation-delay:2.0s" x="36" y="216" font-size="18" fill="#c9d1d9" >Estudante de Cibersegurança &amp; Software</text>
+<text class="l" style="animation-delay:2.4s" x="36" y="246" font-size="18" fill="#c9d1d9" >Foco: Red Team | Pentest</text>
+<text class="l" style="animation-delay:2.8s" x="36" y="276" font-size="18" fill="#c9d1d9" >Stack: JavaScript · HTML · CSS · Supabase</text>
+<text class="l" style="animation-delay:3.2s" x="36" y="306" font-size="18" fill="#c9d1d9" >Sistemas: Linux · Kali Linux · Windows</text>
+<text class="l" style="animation-delay:3.8s" x="36" y="348" font-size="18" fill="#c9d1d9" ><tspan fill="#00ff9c">hellobozzoo@kali</tspan>:<tspan fill="#00c2ff">~</tspan>$ <tspan class="c" fill="#00ff9c">█</tspan></text>
+</svg>
